@@ -1,0 +1,38 @@
+# Local user data & private configuration
+config.json
+backups/
+photos/
+recordings/
+screenshots/
+app_files/
+
+# Third-party / local runtime binaries (bundled during release build)
+bin/
+tools/
+wda/
+
+# Python / Backend
+backend/.venv/
+backend/build/
+backend/dist/
+backend/*.log
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/
+
+# Frontend / Tauri / Rust build artifacts
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/target/
+desktop/src-tauri/resources/
+desktop/src-tauri/gen/
+
+# Temporary, IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.part
+.env
+.env.*
